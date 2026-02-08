@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfectly Placed - Poetry Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="top-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span>Perfectly Placed</span>
+            </div>
+
+            <nav class="main-menu">
+                <ul>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#hero">Explore</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#newsletter">Subscribe</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-icons">
+                <button class="icon search-btn"><img src="https://img.icons8.com/ios-filled/50/000000/search.png" alt="Search"></button>
+                <div class="cart-icon-wrapper">
+                    <button class="icon cart-btn"><img src="https://img.icons8.com/ios-filled/50/000000/shopping-bag.png" alt="Cart"></button>
+                    <span id="cartCount" class="cart-count">0</span>
+                </div>
+                <button class="icon profile-btn"><img src="https://img.icons8.com/ios-filled/50/000000/user-male-circle.png" alt="Profile"></button>
+            </div>
+        </div>
+
+        <!-- Search box -->
+        <div class="search-box" id="searchBox">
+            <input type="text" placeholder="Search products..." id="searchInput">
+            <button class="close-popup">×</button>
+        </div>
+
+        <!-- Cart dropdown -->
+        <div class="cart-dropdown" id="cartDropdown">
+            <h3>Your Cart</h3>
+            <div id="cartItems"></div>
+            <p id="cartTotal">Total: ₹0</p>
+            <button id="clearCart">Clear Cart</button>
+            <button class="close-popup">×</button>
+        </div>
+
+        <!-- Profile dropdown -->
+        <div class="profile-dropdown" id="profileDropdown">
+            <div id="profileForm">
+                <h3>Update Profile</h3>
+                <input type="text" id="nameInput" placeholder="Full Name" required>
+                <input type="email" id="emailInput" placeholder="Email" required>
+                <input type="tel" id="phoneInput" placeholder="Phone Number" required>
+                <button id="saveProfile">Save</button>
+                <p id="formMessage" style="color: red; display: none;">Please fill all fields</p>
+            </div>
+
+            <div id="savedProfile" style="display: none;">
+                <h3>Your Profile</h3>
+                <p><strong>Name:</strong> <span id="savedName"></span></p>
+                <p><strong>Email:</strong> <span id="savedEmail"></span></p>
+                <p><strong>Phone:</strong> <span id="savedPhone"></span></p>
+                <button id="editProfile">Edit</button>
+            </div>
+
+            <button class="close-popup">×</button>
+        </div>
+    </header>
+
+    <!-- Categories section -->
+    <section id="categories" class="categories">
+        <h2>Categories</h2>
+        <nav>
+            <ul>
+                <li>
+                    <a href="hoodies.html">
+                        <img src="https://i.pinimg.com/originals/95/a6/c4/95a6c4ae71f64dca4d9e5083ca85cbc8.jpg" alt="Hoodie">
+                        <span>Hoodies</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="joggers.html">
+                        <img src="https://images.jackjones.com/12261991/4559976/001/jackjones-slimfitjoggers-black.png?v=7e8fa760bf6cadcf6c1c9814aec8c1d0&format=webp&width=1280&quality=90&key=25-0-3" alt="Joggers">
+                        <span>Joggers</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="sweatshirts.html">
+                        <img src="https://i5.walmartimages.com/seo/COSFO-Athletic-Men-s-Sweatshirts-Black-Solid-Long-Sleeve-Crew-Neck-Top-Workout-Pullover-Regular-Sweatshirts_9db751a7-1e45-40f4-afe0-f98b373cfdc2.a70c563b018cf03cefbe3c1c9d782683.jpeg" alt="Sweat Shirt">
+                        <span>Sweat Shirts</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="tshirts.html">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.JLaXgErD-aeOfxJM2bkRMgHaHa?pid=Api&h=220&P=0" alt="T-Shirt">
+                        <span>T-Shirts</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </section>
+
+    <!-- Hero / Explore section -->
+    <section id="hero" class="hero-bg">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Where <span>Poetry</span> meets <span>Fashion</span></h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <a href="#" class="explore-btn">Explore More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Descriptions -->
+    <section id="descriptions" class="descriptions">
+        <div class="desc-item">
+            <h3>The Real Hood</h3>
+            <p>Declare your chosen and declare your life.</p>
+        </div>
+        <div class="desc-item">
+            <h3>Just Poem It</h3>
+            <p>The famous slogan inspired for your perfect fit.</p>
+        </div>
+        <div class="desc-item">
+            <h3>Poet to the Streets</h3>
+            <p>Good Night stories with alternate reality.</p>
+        </div>
+    </section>
+
+    <!-- Testimonials / Reviews -->
+    <section id="testimonials" class="testimonials">
+        <h2>Testimonials</h2>
+        <div class="testi-container">
+            <div class="testi-item">
+                <h3>Top notch stitch</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <p class="author">- Harvey Specter</p>
+            </div>
+            <div class="testi-item">
+                <h3>Intuitive Design</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <p class="author">- Louis Litt</p>
+            </div>
+            <div class="testi-item">
+                <h3>Mind-blowing design</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <p class="author">- Mike Ross</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter / Subscribe -->
+    <section id="newsletter" class="newsletter">
+        <div class="news-content">
+            <h2>Stay updated with our latest collections</h2>
+            <p>Let's show love simply, surprisingly.</p>
+            <form id="subscribeForm">
+                <input type="email" id="emailSubscribe" placeholder="Enter your email" required>
+                <button type="submit" id="subscribeBtn">Subscribe</button>
+            </form>
+            <p id="subscribeMessage" style="margin-top: 15px; font-weight: bold;"></p>
+            <img src="https://thumbs.dreamstime.com/b/fashion-woman-black-wide-brim-hat-red-lips-makeup-mysterious-elegant-lady-portrait-over-gray-beautiful-model-perfect-make-292121144.jpg" alt="Woman in Hat" class="news-image">
+        </div>
+    </section>
+
+    <!-- JavaScript - updated cart display -->
+    <script>
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+        function updateCart() {
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const countEl = document.getElementById('cartCount');
+            const cartItemsDiv = document.getElementById('cartItems');
+            const cartTotalEl = document.getElementById('cartTotal');
+
+            if (countEl) {
+                const count = cart.reduce((sum, item) => sum + item.quantity, 0);
+                countEl.textContent = count;
+            }
+
+            if (cartItemsDiv && cartTotalEl) {
+                cartItemsDiv.innerHTML = '';
+                let total = 0;
+
+                if (cart.length === 0) {
+                    cartItemsDiv.innerHTML = '<p>Your cart is empty.</p>';
+                } else {
+                    cart.forEach((item, index) => {
+                        total += item.price * item.quantity;
+                        const itemEl = document.createElement('div');
+                        itemEl.className = 'cart-item';
+                        itemEl.innerHTML = `
+                            <p>${item.name} × ${item.quantity} - ₹${item.price * item.quantity}</p>
+                            <button onclick="removeFromCart(${index})">Remove</button>
+                        `;
+                        cartItemsDiv.appendChild(itemEl);
+                    });
+                }
+
+                cartTotalEl.textContent = `Total: ₹${total}`;
+            }
+        }
+
+        window.removeFromCart = function(index) {
+            cart.splice(index, 1);
+            updateCart();
+        };
+
+        document.getElementById('clearCart')?.addEventListener('click', () => {
+            cart = [];
+            updateCart();
+        });
+
+        // Load cart on every page
+        updateCart();
+
+        // Your existing toggle / profile / subscribe logic (unchanged)
+        function toggleElement(id) {
+            const el = document.getElementById(id);
+            el.style.display = el.style.display === 'block' ? 'none' : 'block';
+        }
+
+        document.addEventListener('click', function(e) {
+            if (!e.target.closest('.search-btn') && !e.target.closest('#searchBox')) {
+                document.getElementById('searchBox').style.display = 'none';
+            }
+            if (!e.target.closest('.cart-btn') && !e.target.closest('#cartDropdown')) {
+                document.getElementById('cartDropdown').style.display = 'none';
+            }
+            if (!e.target.closest('.profile-btn') && !e.target.closest('#profileDropdown')) {
+                document.getElementById('profileDropdown').style.display = 'none';
+            }
+        });
+
+        document.querySelector('.search-btn').addEventListener('click', () => toggleElement('searchBox'));
+        document.querySelector('.cart-btn').addEventListener('click', () => toggleElement('cartDropdown'));
+        document.querySelector('.profile-btn').addEventListener('click', () => {
+            toggleElement('profileDropdown');
+            document.getElementById('profileForm').style.display = 'block';
+            document.getElementById('savedProfile').style.display = 'none';
+        });
+
+        document.querySelectorAll('.close-popup').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.closest('.search-box, .cart-dropdown, .profile-dropdown').style.display = 'none';
+            });
+        });
+
+        const saveBtn = document.getElementById('saveProfile');
+        const form = document.getElementById('profileForm');
+        const saved = document.getElementById('savedProfile');
+        const message = document.getElementById('formMessage');
+
+        if (saveBtn) {
+            saveBtn.addEventListener('click', () => {
+                const name = document.getElementById('nameInput').value.trim();
+                const email = document.getElementById('emailInput').value.trim();
+                const phone = document.getElementById('phoneInput').value.trim();
+
+                if (name && email && phone) {
+                    document.getElementById('savedName').textContent = name;
+                    document.getElementById('savedEmail').textContent = email;
+                    document.getElementById('savedPhone').textContent = phone;
+                    form.style.display = 'none';
+                    saved.style.display = 'block';
+                    message.style.display = 'none';
+                } else {
+                    message.style.display = 'block';
+                }
+            });
+        }
+
+        document.getElementById('editProfile')?.addEventListener('click', () => {
+            form.style.display = 'block';
+            saved.style.display = 'none';
+            message.style.display = 'none';
+        });
+
+        document.getElementById('subscribeForm')?.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('emailSubscribe').value.trim();
+            const msg = document.getElementById('subscribeMessage');
+
+            if (email) {
+                msg.style.color = '#00ff00';
+                msg.textContent = 'Thank you! You\'ve subscribed.';
+                document.getElementById('emailSubscribe').value = '';
+            } else {
+                msg.style.color = '#ff0000';
+                msg.textContent = 'Please enter your email';
+            }
+        });
+    </script>
+
+</body>
+</html>
